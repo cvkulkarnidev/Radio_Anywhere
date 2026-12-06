@@ -1,0 +1,21 @@
+PASS: FFT locates +150 kHz RF carrier
+PASS: FFT locates negative RF offset
+PASS: FM signal exceeds scan threshold
+PASS: Noise stays below scan threshold
+PASS: FM output rate is exactly 48 kHz
+PASS: FM recovers a clean 1 kHz audio tone
+PASS: 75 us de-emphasis attenuates more than 50 us
+PASS: DSP output remains identical across chunk boundaries
+PASS: TCP header and raw I/Q read
+PASS: RTL commands encoded as standard big-endian packets
+PASS: Full scan covers 206 grid points with 69 tuner changes
+PASS: Full sweep detects synthetic station 87500000
+PASS: Full sweep detects synthetic station 98300000
+PASS: Full sweep detects synthetic station 108000000
+PASS: Full sweep returns exactly the three injected stations
+PASS: Scan cancellation stops before tuning
+All radio engine tests passed.
+
+Java source syntax parse (not Android compilation):
+Java syntax parsed: 8 files
+Android build and device tests: NOT RUN (Android SDK/Gradle unavailable; network DNS disabled).

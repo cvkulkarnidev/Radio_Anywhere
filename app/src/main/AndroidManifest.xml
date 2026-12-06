@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+    <queries>
+        <package android:name="com.sec.android.app.fm"/>
+        <package android:name="com.samsung.android.app.fmradio"/>
+        <package android:name="com.android.fmradio"/>
+        <intent><action android:name="android.intent.action.VIEW"/><data android:scheme="iqsrc"/></intent>
+    </queries>
+    <application android:label="Radio Explorer" android:theme="@style/AppTheme" android:icon="@drawable/ic_radio" android:usesCleartextTraffic="true" android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+        <service android:name=".PlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
+    </application>
+</manifest>
