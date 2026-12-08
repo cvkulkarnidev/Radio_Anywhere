@@ -12,7 +12,7 @@
         <package android:name="com.android.fmradio"/>
         <intent><action android:name="android.intent.action.VIEW"/><data android:scheme="iqsrc"/></intent>
     </queries>
-    <application android:label="Radio Explorer" android:theme="@style/AppTheme" android:icon="@drawable/ic_radio" android:usesCleartextTraffic="true" android:allowBackup="false" android:supportsRtl="true">
+    <application android:label="Radio Anywhere" android:theme="@style/AppTheme" android:icon="@drawable/ic_radio" android:usesCleartextTraffic="true" android:allowBackup="false" android:supportsRtl="true">
         <activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
         <service android:name=".PlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
     </application>

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "air:6:Akashvani Marathi Mumbai Asmita",
+    "name": "Akashvani Marathi Mumbai Asmita",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum04/air052_Auto.m3u8",
+    "detail": "Mumbai · Marathi, Hindi, English",
+    "city": "Mumbai"
+  },
+  {
+    "id": "air:169:FM Gold Mumbai",
+    "name": "FM Gold Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum01/air049_Auto.m3u8",
+    "detail": "Mumbai · Marathi, Hindi, English",
+    "city": "Mumbai"
+  },
+  {
+    "id": "air:170:FM Rainbow Mumbai",
+    "name": "FM Rainbow Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum02/air050_Auto.m3u8",
+    "detail": "Mumbai · Marathi, Hindi, English",
+    "city": "Mumbai"
+  },
+  {
+    "id": "air:171:Samvadita Mumbai",
+    "name": "Samvadita Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum03/air051_Auto.m3u8",
+    "detail": "Mumbai · Marathi, Hindi, English",
+    "city": "Mumbai"
+  },
+  {
+    "id": "air:172:VBS Mumbai",
+    "name": "VBS Mumbai",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airmum05/air053_Auto.m3u8",
+    "detail": "Mumbai · Marathi, Hindi, English",
+    "city": "Mumbai"
+  },
+  {
+    "id": "air:179:Akashvani Pune",
+    "name": "Akashvani Pune",
+    "url": "https://radio.wavespb.com/live/39d650ca0476a1fe/39d650ca0476a1fe.m3u8",
+    "detail": "Pune · Marathi, Hindi, English",
+    "city": "Pune"
+  },
+  {
+    "id": "air:180:Akashvani Pune FM",
+    "name": "Akashvani Pune FM",
+    "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio013/playlist.m3u8",
+    "detail": "Pune · Marathi, Hindi, English",
+    "city": "Pune"
+  },
+  {
+    "id": "air:163:Akashvani Chhatrapati Sambhaji Nagar",
+    "name": "Akashvani Chhatrapati Sambhaji Nagar",
+    "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio065/playlist.m3u8",
+    "detail": "Sambhajinagar · Marathi, Hindi, English",
+    "city": "Sambhajinagar"
+  },
+  {
+    "id": "air:160:Akashvani Ahilyanagar (Ahmednagar)",
+    "name": "Akashvani Ahilyanagar (Ahmednagar)",
+    "url": "https://radio.wavespb.com/live/e52945b98fa63678/e52945b98fa63678.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:176:Akashvani Nasik",
+    "name": "Akashvani Nasik",
+    "url": "https://radio.wavespb.com/live/810a1db2ef684745/810a1db2ef684745.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:174:Akashvani Nagpur",
+    "name": "Akashvani Nagpur",
+    "url": "https://radio.wavespb.com/live/84ad8273437552d7/84ad8273437552d7.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:168:Akashvani Kolhapur",
+    "name": "Akashvani Kolhapur",
+    "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio063/playlist.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:185:Akashvani Solapur",
+    "name": "Akashvani Solapur",
+    "url": "https://radio.wavespb.com/live/2792d5e06dbdc800/2792d5e06dbdc800.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:164:Akashvani Beed",
+    "name": "Akashvani Beed",
+    "url": "https://radio.wavespb.com/live/3f62bdf39635ed61/3f62bdf39635ed61.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:167:Akashvani Jalgaon",
+    "name": "Akashvani Jalgaon",
+    "url": "https://radio.wavespb.com/live/bd41e24a31710397/bd41e24a31710397.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:175:Akashvani Nanded",
+    "name": "Akashvani Nanded",
+    "url": "https://radio.wavespb.com/live/111df0bc650820de/111df0bc650820de.m3u8",
+    "detail": "Maharashtra · Marathi, Hindi, English",
+    "city": "Maharashtra"
+  },
+  {
+    "id": "air:1:Vividh Bharati",
+    "name": "Vividh Bharati",
+    "url": "https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8",
+    "detail": "India · Hindi",
+    "city": "India"
+  },
+  {
+    "id": "air:5:Live News 24x7",
+    "name": "Live News 24x7",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi01/air001_Auto.m3u8",
+    "detail": "India · Hindi, English",
+    "city": "India"
+  },
+  {
+    "id": "air:4:Raagam",
+    "name": "Raagam",
+    "url": "https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8",
+    "detail": "India · Hindi, Tamil, Telugu, Malayalam",
+    "city": "India"
+  }
+]

@@ -44,3 +44,16 @@ jobs:
             app/build/reports/lint-results-debug.*
             app/build/intermediates/lint_intermediate_text_report/debug/lintReportDebug/lint-results-debug.txt
           if-no-files-found: ignore
+
+  stream-probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg if needed
+        run: command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - run: python3 tests/probe_streams.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stream-probe-report
+          path: stream-probe.json
