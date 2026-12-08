@@ -70,3 +70,6 @@ Privacy/security: the online directory sees the search filters and IP address; s
 
 ## Version 2.0
 The home screen uses a bundled direct-stream catalog derived from the CC0 [Akashvani catalog](https://github.com/codito/akashvani), retrieved 2026-12-08. Broadcaster listing: https://akashvani.gov.in/radio/live.php . Local stations are actual online feeds, not inferred FM frequencies. Streams may be off air or geographically limited. Media3 ExoPlayer handles HLS and progressive streams with a bounded retry. Search remains a separate Radio Browser directory. External SDR tools are under Settings. No phone-only FM reception is claimed.
+
+## Version 2.1
+The build discovers independent/community/commercial directory entries and tests candidate URLs with FFprobe. Only audio-positive independent entries are bundled; the build artifact `non-akashvani-stream-report` contains the results. A passing audio probe does not certify brand ownership or that a feed is an exact local FM simulcast. City pages show national online stations separately. Local Android Studio builds can run `python3 tests/prepare_catalog.py` first (requires FFprobe and internet). Existing Akashvani catalog remains unchanged.

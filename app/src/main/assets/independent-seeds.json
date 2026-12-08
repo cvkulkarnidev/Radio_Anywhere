@@ -1,0 +1,119 @@
+[
+  {
+    "id": "independent:mirchi-love",
+    "name": "Mirchi Love",
+    "city": "India",
+    "url": "https://drive.uber.radio/uber/bollywoodlove/icecast.audio",
+    "detail": "Hindi · romantic music · online listing",
+    "source": "https://72fm.com/station/0e5dfcc8-99e2-4fed-a232-7f4bf23ba3c3",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-mirchi-hindi",
+    "name": "Radio Mirchi Hindi",
+    "city": "India",
+    "url": "https://eu8.fastcast4u.com/proxy/clyedupq/stream",
+    "detail": "Hindi · online listing",
+    "source": "https://72fm.com/station/cdd3b5a0-47f6-46d5-8209-b78e8b10ff6e",
+    "type": "independent"
+  },
+  {
+    "id": "independent:mixify-90s-hits",
+    "name": "Mixify 90s Hits",
+    "city": "India",
+    "url": "https://server.mixify.in/listen/listen/radio.mp3",
+    "detail": "Hindi · 90s Bollywood",
+    "source": "https://tingfm.com/radio/70585",
+    "type": "independent"
+  },
+  {
+    "id": "independent:mixify-evergreen",
+    "name": "Mixify Evergreen",
+    "city": "India",
+    "url": "https://server.mixify.in/listen/evergreen/radio.mp3",
+    "detail": "Hindi · classic Bollywood",
+    "source": "https://spinnradio.com/station/mixify-in",
+    "type": "independent"
+  },
+  {
+    "id": "independent:mixify-hindi-hits",
+    "name": "Mixify Hindi Hits",
+    "city": "India",
+    "url": "https://server.mixify.in/listen/new_hits/radio.mp3",
+    "detail": "Hindi · modern Bollywood",
+    "source": "https://www.liveradio.uk/stations/mixify-hindi-hits",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-city-hindi",
+    "name": "Radio City Hindi",
+    "city": "India",
+    "url": "http://prclive1.listenon.in:9960",
+    "detail": "Hindi · online listing",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-city-classics",
+    "name": "Radio City Classics",
+    "city": "India",
+    "url": "http://prclive1.listenon.in:8996",
+    "detail": "Hindi · online listing",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-city-kishore-kumar",
+    "name": "Radio City Kishore Kumar",
+    "city": "India",
+    "url": "http://prclive1.listenon.in:8834",
+    "detail": "Hindi · online listing",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-city-lata-mangeshkar",
+    "name": "Radio City Lata Mangeshkar",
+    "city": "India",
+    "url": "http://prclive1.listenon.in:8832",
+    "detail": "Hindi · online listing",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-city-ghazal",
+    "name": "Radio City Ghazal",
+    "city": "India",
+    "url": "http://prclive1.listenon.in:8860",
+    "detail": "Hindi · online listing",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-city-love",
+    "name": "Radio City Love",
+    "city": "India",
+    "url": "http://prc.streamguys1.com/secure-radiocity-love.mp3",
+    "detail": "Hindi · online listing",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:radio-madhuban",
+    "name": "Radio Madhuban",
+    "city": "India",
+    "url": "http://icecast.bkwsu.eu:80/radiomadhuban.mp3",
+    "detail": "Hindi · devotional",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  },
+  {
+    "id": "independent:bollywood-radio",
+    "name": "Bollywood Radio",
+    "city": "India",
+    "url": "http://radio.bollywoodradio.de/128",
+    "detail": "Hindi · online music",
+    "source": "https://emisoras.onlinegratis.tv/india/",
+    "type": "independent"
+  }
+]
